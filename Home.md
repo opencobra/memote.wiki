@@ -7,7 +7,7 @@ We're hard at work to make memote the most comprehensive functional testing pipe
 ## Test Catalogue
 Overview of the status of tests that memote runs
 
-**core**
+### core
 1. basic
 - [X] Test presence model ID
 - [x] Test presence genes
@@ -76,7 +76,7 @@ Overview of the status of tests that memote runs
         - [X] Test that exchange reaction IDs are all prefixed with 'EX_'
         - [X] Test that sink reaction IDs are all prefixed with 'SK_'
 
-**data**
+### data
 1. basic
 - [ ] Test if input data is present
 - [ ] Test that input data is in the specified format
