@@ -1,4 +1,4 @@
-# Memote - A continuously integrated _me_tabolic _mo_del _te_sting suite
+# Memote - A continuously integrated metabolic model testing suite
 
 **DISCLAIMER: This page is currently under construction. **
 
