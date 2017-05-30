@@ -22,7 +22,7 @@ Overview of the status of tests that memote runs
 - [ ] (Test for version increment (requires git history))?
 2. biomass
 - [X] Test presence biomass reaction(s) [#23](https://github.com/biosustain/memote/pull/23)
-- [X] Test biomass consistency (sum = 1 g/mmol/h) [#23](https://github.com/biosustain/memote/pull/23)
+- [X] Test biomass consistency (sum = 1 g/ gDW) [#23](https://github.com/biosustain/memote/pull/23)
 - [X] Test biomass production (growth rate) in default state of the model [#56](https://github.com/biosustain/memote/pull/56)
 - [X] Test biomass precursor production in default state of the model [#56](https://github.com/biosustain/memote/pull/56)
 - [X] Test biomass precursor production in open state of the model [#56](https://github.com/biosustain/memote/pull/56)
