@@ -29,8 +29,8 @@ Overview of the status of tests that memote runs
 - [ ] Test against unrealistic growth [#38](https://github.com/biosustain/memote/issues/38)
 - [X] Test biomass precursor production in default state of the model [#56](https://github.com/biosustain/memote/pull/56)
 - [X] Test biomass precursor production in open state of the model [#56](https://github.com/biosustain/memote/pull/56)
-- [X] Test presence of GAM in biomass reaction [#101](https://github.com/biosustain/memote/pull/101) [#63](https://github.com/biosustain/memote/pull/63)
-- [X] Test presence of NGAM in model [#100](https://github.com/biosustain/memote/pull/100) [#64](https://github.com/biosustain/memote/pull/64)
+- [X] Test presence of GAM in biomass reaction [#101](https://github.com/biosustain/memote/pull/101), [#63](https://github.com/biosustain/memote/pull/63)
+- [X] Test presence of NGAM in model [#100](https://github.com/biosustain/memote/pull/100), [#64](https://github.com/biosustain/memote/pull/64)
 - [ ] Test presence of biomass reaction annotation
     - [ ] > 1 Pubmed ID
     - [ ] human readable 'decision/ evidence' description field [ECO](http://www.evidenceontology.org/userguide/))?
@@ -40,7 +40,7 @@ Overview of the status of tests that memote runs
 - [X] Test ATP production in closed state of the model [#57](https://github.com/biosustain/memote/pull/57)
 - [ ] Test NADH production in closed state of the model
 - [ ] Test NADPH production in closed state of the model
-- [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57) [#35](https://github.com/biosustain/memote/issues/35)
+- [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57), [#35](https://github.com/biosustain/memote/issues/35)
 - [X] Test blocked reactions [#58](https://github.com/biosustain/memote/pull/58), [#83](https://github.com/biosustain/memote/pull/83), [#69](https://github.com/biosustain/memote/issues/69)
 - [ ] Test thermodynamic consistency
 - [ ] Test for reasonable bounds [#3](https://github.com/biosustain/memote/issues/3)
@@ -74,7 +74,7 @@ Overview of the status of tests that memote runs
     - [ ] SMILES
     - [ ] InChI Full Lenght
 - [X] Test validity of metabolite annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
-- [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103) [#62](https://github.com/biosustain/memote/pull/62)
+- [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103), [#62](https://github.com/biosustain/memote/pull/62)
 - [X] Test presence reaction annotations [#103](https://github.com/biosustain/memote/pull/103)
 - [X] Test presence of specific type of reaction annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
     - [X] Rhea
@@ -107,17 +107,17 @@ Overview of the status of tests that memote runs
         - [X] Test that abc transport reactions are tagged with 'abc' [#20](https://github.com/biosustain/memote/pull/20)
         - [X] Test that metabolite IDs are all lower-case within exceptions
         - [ ] Test that reaction IDs are all upper-case within exceptions
-        - [X] Test that demand reaction IDs are all prefixed with 'DM_' [#20](https://github.com/biosustain/memote/pull/20) [#66](https://github.com/biosustain/memote/pull/66)
-        - [X] Test that exchange reaction IDs are all prefixed with 'EX_' [#20(https://github.com/biosustain/memote/pull/20)[#66](https://github.com/biosustain/memote/pull/66)
-        - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102)[#66](https://github.com/biosustain/memote/pull/66)
+        - [X] Test that demand reaction IDs are all prefixed with 'DM_' [#20](https://github.com/biosustain/memote/pull/20),  [#66](https://github.com/biosustain/memote/pull/66)
+        - [X] Test that exchange reaction IDs are all prefixed with 'EX_' [#20](https://github.com/biosustain/memote/pull/20), [#66](https://github.com/biosustain/memote/pull/66)
+        - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102), [#66](https://github.com/biosustain/memote/pull/66)
 
 ### data
 1. basic
 - [ ] Test if input data is present [#39](https://github.com/biosustain/memote/issues/39)
 - [ ] Test that input data is in the specified format [#39](https://github.com/biosustain/memote/issues/39)
 2. genome
-- [ ] Test if gene essentiality data is available [#39](https://github.com/biosustain/memote/issues/39) [#77](https://github.com/biosustain/memote/issues/77)
-- [ ] Test if predictions equal gene essentiality results [#39](https://github.com/biosustain/memote/issues/39) [#77](https://github.com/biosustain/memote/issues/77)
+- [ ] Test if gene essentiality data is available [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
+- [ ] Test if predictions equal gene essentiality results [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
 3. media
 - [ ] Test model for known carbon splits [#75](https://github.com/biosustain/memote/issues/75)
 - [ ] Test model for P/O-ratios [#75](https://github.com/biosustain/memote/issues/75)
