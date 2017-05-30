@@ -21,21 +21,23 @@ Overview of the status of tests that memote runs
 - [ ] Calculate degree of completeness (requires gbk as input)
 - [ ] (Test for version increment (requires git history))?
 2. biomass
-- [X] Test presence biomass reaction(s)
-- [X] Test biomass consistency (sum = 1 g/mmol/h)
-- [X] Test biomass production (growth rate) in default state of the model
-- [X] Test biomass precursor production in default state of the model
-- [X] Test biomass precursor production in open state of the model
+- [X] Test presence biomass reaction(s) (#23)[https://github.com/biosustain/memote/pull/23]
+- [X] Test biomass consistency (sum = 1 g/mmol/h) (#23)[https://github.com/biosustain/memote/pull/23]
+- [X] Test biomass production (growth rate) in default state of the model (#56)[https://github.com/biosustain/memote/pull/56]
+- [X] Test biomass precursor production in default state of the model (#56)[https://github.com/biosustain/memote/pull/56]
+- [X] Test biomass precursor production in open state of the model (#56)[https://github.com/biosustain/memote/pull/56]
+- [X] Test presence of GAM in biomass reaction [#101](https://github.com/biosustain/memote/pull/101)
+- [X] Test presence of NGAM in model [#100](https://github.com/biosustain/memote/pull/100)
 - [ ] Test presence of biomass reaction annotation
     - [ ] > 1 Pubmed ID
     - [ ] human readable 'decision/ evidence' description field [ECO](http://www.evidenceontology.org/userguide/))?
 3. consistency
-- [X] Test stoichiometric consistency
-- [X] Test ATP production in closed state of the model
+- [X] Test stoichiometric consistency (#14)[https://github.com/biosustain/memote/pull/14], (#55)[https://github.com/biosustain/memote/pull/55]
+- [X] Test ATP production in closed state of the model (#57)[https://github.com/biosustain/memote/pull/57]
 - [ ] Test NADH production in closed state of the model
 - [ ] Test NADPH production in closed state of the model
-- [X] Test unbalanced reactions
-- [X] Test blocked reactions
+- [X] Test unbalanced reactions (#57)[https://github.com/biosustain/memote/pull/57]
+- [X] Test blocked reactions (#58)[https://github.com/biosustain/memote/pull/58], (#83)[https://github.com/biosustain/memote/pull/83]
 - [ ] Test thermodynamic consistency
 - [ ] (Test reaction direction/ reversibility based on estimated standard deltaG)?
 - [ ] Calculate metabolic space that is completely computable (based on blocked reactions)
@@ -50,9 +52,9 @@ Overview of the status of tests that memote runs
 - [ ] Test style of reaction confidence score to be in accordance with specified SOP
 - [ ] (Test confidence score 3 and 4 reactions for presence of DOI (or better Pubmed ID) in annotation dict)?
 - [ ] (Test number of included DOI (or better Pubmed ID) == number of reactions as a score for manual curation)?
-- [X] Test consistency of metabolite IDs (belonging to a known database namespace)
-- [X] Test presence metabolite annotations
-- [X] Test presence of specific type of metabolite annotations in MIRIAM style
+- [X] Test consistency of metabolite IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test presence metabolite annotations [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test presence of specific type of metabolite annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
     - [X] Kegg
     - [X] Seed
     - [X] InChI Key
@@ -65,10 +67,10 @@ Overview of the status of tests that memote runs
     - [ ] Pubchem Compound ID
     - [ ] SMILES
     - [ ] InChI Full Lenght
-- [X] Test validity of metabolite annotation identifiers
-- [X] Test consistency of reaction IDs (belonging to a known database namespace)
-- [X] Test presence reaction annotations
-- [X] Test presence of specific type of reaction annotations in MIRIAM style
+- [X] Test validity of metabolite annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test presence reaction annotations [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test presence of specific type of reaction annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
     - [X] Rhea
     - [X] Kegg
     - [X] MetaNetX
@@ -93,15 +95,15 @@ Overview of the status of tests that memote runs
 - [ ] Test validity of gene annotation identifiers
 5. syntax
     1. BiGG specific:
-        - [X] Test if non-transport reactions tagged to be in a compartment act on metabolites from that compartment
-        - [X] Test if non-transport reactions outside the cytosol are tagged accordingly
-        - [X] Test that non-abc transport reactions are tagged with 't'
-        - [X] Test that abc transport reactions are tagged with 'abc'
+        - [X] Test if non-transport reactions tagged to be in a compartment act on metabolites from that compartment (#10)[https://github.com/biosustain/memote/pull/10]
+        - [X] Test if non-transport reactions outside the cytosol are tagged accordingly (#10)[https://github.com/biosustain/memote/pull/10]
+        - [X] Test that non-abc transport reactions are tagged with 't' (#20)[https://github.com/biosustain/memote/pull/20]
+        - [X] Test that abc transport reactions are tagged with 'abc' (#20)[https://github.com/biosustain/memote/pull/20]
         - [X] Test that metabolite IDs are all lower-case within exceptions
         - [ ] Test that reaction IDs are all upper-case within exceptions
-        - [X] Test that demand reaction IDs are all prefixed with 'DM_'
-        - [X] Test that exchange reaction IDs are all prefixed with 'EX_'
-        - [X] Test that sink reaction IDs are all prefixed with 'SK_'
+        - [X] Test that demand reaction IDs are all prefixed with 'DM_' (#20)[https://github.com/biosustain/memote/pull/20]
+        - [X] Test that exchange reaction IDs are all prefixed with 'EX_' (#20)[https://github.com/biosustain/memote/pull/20]
+        - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102)
 
 ### data
 1. basic
