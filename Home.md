@@ -80,8 +80,8 @@ Overview of the status of tests that memote runs
     - [X] Biocyc
     - [ ] Pubchem
     - [ ] Chebi
-- [X] Test validity of reaction annotation identifiers
-- [X] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism)
+- [X] Test validity of reaction annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
+- [ ] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism)
 - [ ] Test presence gene annotations
 - [ ] Test presence of specific type of gene annotations in MIRIAM style
     - [ ] RefSeq gene ID
