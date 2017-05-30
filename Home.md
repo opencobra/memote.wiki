@@ -16,39 +16,55 @@ Overview of the status of tests that memote runs
 - [x] Test presence metabolites
 - [X] Test presence metabolite cormula
 - [ ] Test presence metabolite charge
+- [ ] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1
 - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
 - [ ] Calculate degree of completeness (requires gbk as input)
+- [ ] (Test for version increment (requires git history))?
 2. biomass
 - [X] Test presence biomass reaction(s)
 - [X] Test biomass consistency (sum = 1 g/mmol/h)
 - [X] Test biomass production (growth rate) in default state of the model
 - [X] Test biomass precursor production in default state of the model
 - [X] Test biomass precursor production in open state of the model
+- [ ] Test presence of biomass reaction annotation
+    - [ ] > 1 Pubmed ID
+    - [ ] human readable 'decision/ evidence' description field [ECO](http://www.evidenceontology.org/userguide/))?
 3. consistency
 - [X] Test stoichiometric consistency
 - [X] Test ATP production in closed state of the model
+- [ ] Test NADH production in closed state of the model
+- [ ] Test NADPH production in closed state of the model
 - [X] Test unbalanced reactions
 - [X] Test blocked reactions
-- [ ] Calculate 
+- [ ] Test thermodynamic consistency
+- [ ] (Test reaction direction/ reversibility based on estimated standard deltaG)?
+- [ ] Calculate metabolic space that is completely computable (based on blocked reactions)
 - [ ] Test cycle reactions
+- [ ] Test constant size of experimental bounds => warning if unconstrained
+- [ ] (Test consistent unit definition)?
 4. annotation
-- [ ] Test presence reaction subsystem
-- [ ] Test subsystem more than central carbon metabolism
+- [ ] (Test presence of a human readable 'decision/ evidence' description field in annotation in the form of [ECO](http://www.evidenceontology.org/userguide/))?
+- [ ] (Test presence reaction subsystem (SEED or KEGG))?
+- [ ] (Test subsystem more than central carbon metabolism)?
 - [ ] Test presence of reaction confidence score
 - [ ] Test style of reaction confidence score to be in accordance with specified SOP
-- [ ] (Test confidence score 3 and 4 reactions for presence of DOI in annotation dict)? 
+- [ ] (Test confidence score 3 and 4 reactions for presence of DOI (or better Pubmed ID) in annotation dict)?
+- [ ] (Test number of included DOI (or better Pubmed ID) == number of reactions as a score for manual curation)?
 - [X] Test consistency of metabolite IDs (belonging to a known database namespace)
 - [X] Test presence metabolite annotations
 - [X] Test presence of specific type of metabolite annotations in MIRIAM style
     - [X] Kegg
     - [X] Seed
-    - [X] InchI
+    - [X] InChI Key
     - [X] Chebi
     - [X] HMDB
     - [X] Reactome
     - [X] MetaNetX
     - [X] BiGG
     - [X] Biocyc
+    - [ ] Pubchem Compound ID
+    - [ ] SMILES
+    - [ ] InChI Full Lenght
 - [X] Test validity of metabolite annotation identifiers
 - [X] Test consistency of reaction IDs (belonging to a known database namespace)
 - [X] Test presence reaction annotations
@@ -60,6 +76,8 @@ Overview of the status of tests that memote runs
     - [X] EC-Code
     - [X] BRENDA
     - [X] Biocyc
+    - [ ] Pubchem
+    - [ ] Chebi
 - [X] Test validity of reaction annotation identifiers
 - [X] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism)
 - [ ] Test presence gene annotations
@@ -71,6 +89,7 @@ Overview of the status of tests that memote runs
     - [ ] EC-Code
     - [ ] BRENDA
     - [ ] E.Coli Gene Names
+    - [ ] KEGG
 - [ ] Test validity of gene annotation identifiers
 5. syntax
     1. BiGG specific:
