@@ -12,10 +12,11 @@ Overview of the status of tests that memote runs
 - [X] Test presence model ID
 - [x] Test presence genes
 - [x] Test presence reactions
-- [ ] Test presence GPR
+- [ ] Test presence GPR [#61](https://github.com/biosustain/memote/issues/61)
 - [x] Test presence metabolites
 - [X] Test presence metabolite cormula
 - [ ] Test presence metabolite charge
+- [ ] Statistics on constraint distribution (How many reactions are unconstrained, irreversible, have an upper bound, etc.)[#67](https://github.com/biosustain/memote/issues/67)
 - [ ] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1
 - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
 - [ ] Calculate degree of completeness (requires gbk as input)
@@ -24,35 +25,40 @@ Overview of the status of tests that memote runs
 - [X] Test presence biomass reaction(s) [#23](https://github.com/biosustain/memote/pull/23)
 - [X] Test biomass consistency (sum = 1 g/ gDW) [#23](https://github.com/biosustain/memote/pull/23)
 - [X] Test biomass production (growth rate) in default state of the model [#56](https://github.com/biosustain/memote/pull/56)
+- [ ] Provide advanced statistics on how to improve growth rate [#76](https://github.com/biosustain/memote/issues/76)
+- [ ] Test against unrealistic growth [#38](https://github.com/biosustain/memote/issues/38)
 - [X] Test biomass precursor production in default state of the model [#56](https://github.com/biosustain/memote/pull/56)
 - [X] Test biomass precursor production in open state of the model [#56](https://github.com/biosustain/memote/pull/56)
-- [X] Test presence of GAM in biomass reaction [#101](https://github.com/biosustain/memote/pull/101)
-- [X] Test presence of NGAM in model [#100](https://github.com/biosustain/memote/pull/100)
+- [X] Test presence of GAM in biomass reaction [#101](https://github.com/biosustain/memote/pull/101) [#63](https://github.com/biosustain/memote/pull/63)
+- [X] Test presence of NGAM in model [#100](https://github.com/biosustain/memote/pull/100) [#64](https://github.com/biosustain/memote/pull/64)
 - [ ] Test presence of biomass reaction annotation
     - [ ] > 1 Pubmed ID
     - [ ] human readable 'decision/ evidence' description field [ECO](http://www.evidenceontology.org/userguide/))?
 3. consistency
+- [ ] Test logic of GPR - [#61](https://github.com/biosustain/memote/pull/61)
 - [X] Test stoichiometric consistency [#14](https://github.com/biosustain/memote/pull/14), [#55](https://github.com/biosustain/memote/pull/55)
 - [X] Test ATP production in closed state of the model [#57](https://github.com/biosustain/memote/pull/57)
 - [ ] Test NADH production in closed state of the model
 - [ ] Test NADPH production in closed state of the model
-- [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57)
-- [X] Test blocked reactions [#58](https://github.com/biosustain/memote/pull/58), [#83](https://github.com/biosustain/memote/pull/83)
+- [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57) [#35](https://github.com/biosustain/memote/issues/35)
+- [X] Test blocked reactions [#58](https://github.com/biosustain/memote/pull/58), [#83](https://github.com/biosustain/memote/pull/83), [#69](https://github.com/biosustain/memote/issues/69)
 - [ ] Test thermodynamic consistency
-- [ ] (Test reaction direction/ reversibility based on estimated standard deltaG)?
+- [ ] Test for reasonable bounds [#3](https://github.com/biosustain/memote/issues/3)
+- [ ] (Test reaction direction/ reversibility based on estimated standard deltaG)? [#60](https://github.com/biosustain/memote/issues/60)
 - [ ] Calculate metabolic space that is completely computable (based on blocked reactions)
-- [ ] Test cycle reactions
+- [ ] Test cycle reactions [#104](https://github.com/biosustain/memote/issues/104)
 - [ ] Test constant size of experimental bounds => warning if unconstrained
 - [ ] (Test consistent unit definition)?
+- [ ] (Test correct directionality of transport reactions)? [#70](https://github.com/biosustain/memote/issues/70)
 4. annotation
 - [ ] (Test presence of a human readable 'decision/ evidence' description field in annotation in the form of [ECO](http://www.evidenceontology.org/userguide/))?
 - [ ] (Test presence reaction subsystem (SEED or KEGG))?
 - [ ] (Test subsystem more than central carbon metabolism)?
-- [ ] Test presence of reaction confidence score
-- [ ] Test style of reaction confidence score to be in accordance with specified SOP
+- [ ] Test presence of reaction confidence score [#59](https://github.com/biosustain/memote/issues/59)
+- [ ] Test style of reaction confidence score to be in accordance with specified SOP [#59](https://github.com/biosustain/memote/issues/59)
 - [ ] (Test confidence score 3 and 4 reactions for presence of DOI (or better Pubmed ID) in annotation dict)?
 - [ ] (Test number of included DOI (or better Pubmed ID) == number of reactions as a score for manual curation)?
-- [X] Test consistency of metabolite IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test consistency of metabolite IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103) [#62](https://github.com/biosustain/memote/pull/62)
 - [X] Test presence metabolite annotations [#103](https://github.com/biosustain/memote/pull/103)
 - [X] Test presence of specific type of metabolite annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
     - [X] Kegg
@@ -61,14 +67,14 @@ Overview of the status of tests that memote runs
     - [X] Chebi
     - [X] HMDB
     - [X] Reactome
-    - [X] MetaNetX
+    - [X] MetaNetX [#33](https://github.com/biosustain/memote/issues/33)
     - [X] BiGG
     - [X] Biocyc
     - [ ] Pubchem Compound ID
     - [ ] SMILES
     - [ ] InChI Full Lenght
 - [X] Test validity of metabolite annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
-- [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103)
+- [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103) [#62](https://github.com/biosustain/memote/pull/62)
 - [X] Test presence reaction annotations [#103](https://github.com/biosustain/memote/pull/103)
 - [X] Test presence of specific type of reaction annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
     - [X] Rhea
@@ -101,16 +107,23 @@ Overview of the status of tests that memote runs
         - [X] Test that abc transport reactions are tagged with 'abc' [#20](https://github.com/biosustain/memote/pull/20)
         - [X] Test that metabolite IDs are all lower-case within exceptions
         - [ ] Test that reaction IDs are all upper-case within exceptions
-        - [X] Test that demand reaction IDs are all prefixed with 'DM_' [#20](https://github.com/biosustain/memote/pull/20)
-        - [X] Test that exchange reaction IDs are all prefixed with 'EX_' [#20](https://github.com/biosustain/memote/pull/20)
-        - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102)
+        - [X] Test that demand reaction IDs are all prefixed with 'DM_' [#20](https://github.com/biosustain/memote/pull/20) [#66](https://github.com/biosustain/memote/pull/66)
+        - [X] Test that exchange reaction IDs are all prefixed with 'EX_' [#20(https://github.com/biosustain/memote/pull/20)[#66](https://github.com/biosustain/memote/pull/66)
+        - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102)[#66](https://github.com/biosustain/memote/pull/66)
 
 ### data
 1. basic
-- [ ] Test if input data is present
-- [ ] Test that input data is in the specified format
+- [ ] Test if input data is present [#39](https://github.com/biosustain/memote/issues/39)
+- [ ] Test that input data is in the specified format [#39](https://github.com/biosustain/memote/issues/39)
 2. genome
-- [ ] Test if gene essentiality data is available
-- [ ] Test if predictions equal gene essentiality results
+- [ ] Test if gene essentiality data is available [#39](https://github.com/biosustain/memote/issues/39) [#77](https://github.com/biosustain/memote/issues/77)
+- [ ] Test if predictions equal gene essentiality results [#39](https://github.com/biosustain/memote/issues/39) [#77](https://github.com/biosustain/memote/issues/77)
 3. media
+- [ ] Test model for known carbon splits [#75](https://github.com/biosustain/memote/issues/75)
+- [ ] Test model for P/O-ratios [#75](https://github.com/biosustain/memote/issues/75)
+- [ ] Test predicted in silico behaviour against experimental measurements on different growth media [#68](https://github.com/biosustain/memote/issues/68), [#71](https://github.com/biosustain/memote/issues/71)
 4. secprod
+- [ ] Test if compounds known to accumulate overlap with demand reactions [#65](https://github.com/biosustain/memote/pull/65)
+- [ ] Test for known secretion products [#72](https://github.com/biosustain/memote/issues/72)
+5. auxotrophies
+- [ ] Test that the model does not grow/ produce a certain compound in a certain condition [#74](https://github.com/biosustain/memote/issues/74)
