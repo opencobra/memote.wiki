@@ -16,6 +16,8 @@ Overview of the status of tests that memote runs
 - [x] Test presence metabolites
 - [X] Test presence metabolite cormula
 - [ ] Test presence metabolite charge
+- [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
+- [ ] Calculate degree of completeness (requires gbk as input)
 2. biomass
 - [X] Test presence biomass reaction(s)
 - [X] Test biomass consistency (sum = 1 g/mmol/h)
@@ -27,8 +29,14 @@ Overview of the status of tests that memote runs
 - [X] Test ATP production in closed state of the model
 - [X] Test unbalanced reactions
 - [X] Test blocked reactions
+- [ ] Calculate 
 - [ ] Test cycle reactions
 4. annotation
+- [ ] Test presence reaction subsystem
+- [ ] Test subsystem more than central carbon metabolism
+- [ ] Test presence of reaction confidence score
+- [ ] Test style of reaction confidence score to be in accordance with specified SOP
+- [ ] (Test confidence score 3 and 4 reactions for presence of DOI in annotation dict)? 
 - [X] Test consistency of metabolite IDs (belonging to a known database namespace)
 - [X] Test presence metabolite annotations
 - [X] Test presence of specific type of metabolite annotations in MIRIAM style
