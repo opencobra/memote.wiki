@@ -32,7 +32,7 @@ As an optional input, memote supports the use of YAML formatted configuration fi
                 -known_medium.yml
                 or
                 -known_medium.yml
-                -c-source: metabolite_id #overrides the c-source in the known_medium.yml
+                -metabolite_id_2b_replaced: metabolite_id #overrides the c-source in the known_medium.yml
                 or
                 [metabolite_id1, metabolite_id2, metabolite_id3] #build a custom medium
        Objective:
