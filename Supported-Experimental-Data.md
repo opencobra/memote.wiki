@@ -27,20 +27,24 @@ Note: It is important to use the same gene IDs that are used by the model!
 As an optional input, memote supports the use of YAML formatted configuration files. Here a user can specify the details of the conditions used for a given experiment. 
 
 ## Configuration Template:
-    Experiment_ID:
-        Medium: 
-                -known_medium.yml
-                or
-                -known_medium.yml
-                -metabolite_id_2b_replaced: metabolite_id #overrides the c-source in the known_medium.yml
-                or
-                [metabolite_id1, metabolite_id2, metabolite_id3] #build a custom medium
-       Objective:
-                -reaction_id
-                or
-                -Optlang_Obj_Function.json
-       Regulation:
-                -Ratio Constraint Definion
+
+   Medium: 
+            filename:
+                known_medium.csv
+            replace_components:
+                -metabolite_id_2b_replaced:
+                    metabolite_replacement # Single replacement
+                    or
+                    [metabolite_id1, metabolite_id2, metabolite_id3] # List replacement
+                    or
+                    -1 # Removing metabolite_id_2b_replaced
+
+   Objective:
+            -reaction_id
+            or
+            -Optlang_Obj_Function.json
+   Regulation:
+            -Ratio Constraint Definion
 
 For instance, if the gene essentiality study was carried out in a special medium the model's constrains on uptake reactions have to be adapted. So, instead of using M9 minimal medium and glucose, a user has used a different carbon source: "e_M9_mannose.csv".
 
