@@ -28,7 +28,7 @@ As an optional input, memote supports the use of YAML formatted configuration fi
 
 ## Configuration Template:
 
-   Medium: 
+    Medium: 
             filename:
                 known_medium.csv
             replace_components:
@@ -39,11 +39,11 @@ As an optional input, memote supports the use of YAML formatted configuration fi
                     or
                     -1 # Removing metabolite_id_2b_replaced
 
-   Objective:
+    Objective:
             -reaction_id
             or
             -Optlang_Obj_Function.json
-   Regulation:
+    Regulation:
             -Ratio Constraint Definion
 
 For instance, if the gene essentiality study was carried out in a special medium the model's constrains on uptake reactions have to be adapted. So, instead of using M9 minimal medium and glucose, a user has used a different carbon source: "e_M9_mannose.csv".
