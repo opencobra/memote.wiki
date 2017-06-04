@@ -12,12 +12,12 @@ Overview of the status of tests that memote runs
 - [X] Test presence model ID
 - [x] Test presence genes
 - [x] Test presence reactions
-- [ ] Test presence GPR [#61](https://github.com/biosustain/memote/issues/61), [#108](https://github.com/biosustain/memote/pull/108)
+- [X] Test presence GPR [#61](https://github.com/biosustain/memote/issues/61), [#108](https://github.com/biosustain/memote/pull/108)
 - [x] Test presence metabolites
 - [X] Test presence metabolite formula 
-- [ ] Test presence metabolite charge [#106](https://github.com/biosustain/memote/issues/106), [#108](https://github.com/biosustain/memote/pull/108)
-- [ ] Statistics on constraint distribution (How many reactions are unconstrained, irreversible, have an upper bound, etc.)[#67](https://github.com/biosustain/memote/issues/67), [#108](https://github.com/biosustain/memote/pull/108)
-- [ ] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1 [#107](https://github.com/biosustain/memote/issues/107), [#108](https://github.com/biosustain/memote/pull/108)
+- [X] Test presence metabolite charge [#106](https://github.com/biosustain/memote/issues/106), [#108](https://github.com/biosustain/memote/pull/108)
+- [X] Statistics on constraint distribution (How many reactions are unconstrained, irreversible, have an upper bound, etc.)[#67](https://github.com/biosustain/memote/issues/67), [#108](https://github.com/biosustain/memote/pull/108)
+- [X] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1 [#107](https://github.com/biosustain/memote/issues/107), [#108](https://github.com/biosustain/memote/pull/108)
 - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
 - [ ] Calculate degree of completeness (requires gbk as input)
 - [ ] (Test for version increment (requires git history))?
