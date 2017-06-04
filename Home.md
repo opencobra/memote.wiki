@@ -14,7 +14,7 @@ Overview of the status of tests that memote runs
 - [x] Test presence reactions
 - [ ] Test presence GPR [#61](https://github.com/biosustain/memote/issues/61)
 - [x] Test presence metabolites
-- [X] Test presence metabolite cormula
+- [X] Test presence metabolite formula
 - [ ] Test presence metabolite charge
 - [ ] Statistics on constraint distribution (How many reactions are unconstrained, irreversible, have an upper bound, etc.)[#67](https://github.com/biosustain/memote/issues/67)
 - [ ] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1
