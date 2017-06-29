@@ -34,14 +34,14 @@ As an optional input, memote supports the use of YAML formatted configuration fi
             replace_components:
                 -metabolite_id_2b_replaced:
                     metabolite_replacement # Single replacement
-                    or
+                    # or
                     [metabolite_id1, metabolite_id2, metabolite_id3] # List replacement
-                    or
+                    # or
                     -1 # Removing metabolite_id_2b_replaced
 
     Objective:
             -reaction_id
-            or
+            # or
             -Optlang_Obj_Function.json
     Regulation:
             -Ratio Constraint Definion
