@@ -34,7 +34,7 @@ version: "0.1"
 experiments:
   Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
     medium: "known_medium.csv"
-    objective:
+    objectives:
       - "single_reaction_id"
       # or
       - "Optlang_Obj_Function.json"
@@ -54,7 +54,7 @@ version: "1.1"
 experiments:
   strain_V28_essentiality_m9_mannose:
     medium: "m9_mannose.csv"
-    objective:
+    objectives:
       - "BIOMASS"
     regulation:
       - "ratio_constraint_definion.json"
