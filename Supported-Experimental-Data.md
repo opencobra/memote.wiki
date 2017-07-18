@@ -63,7 +63,7 @@ experiments:
 
 Note: Omitting the principal parameters [Medium, Objective, Regulation] of a config file or the config file itself will lead to memote using the default model settings!
 
-The configuration file is validated against the following JSON schema:
+The configuration file is validated against the following [JSON schema](http://spacetelescope.github.io/understanding-json-schema/):
 
 ```json
 {
@@ -72,7 +72,7 @@ The configuration file is validated against the following JSON schema:
     "description": "The following JSON schema is used to validate a configuration file (typically YAML) that describes one or more experiments to be tested by memote.",
 
     "definitions": {
-        "stringList": {
+        "stringSet": {
             "type": "array",
             "items": { "type": "string" },
             "uniqueItems": true
@@ -81,8 +81,8 @@ The configuration file is validated against the following JSON schema:
             "type": "object",
             "properties": {
                 "medium": { "type": "string" },
-                "objectives": { "$ref": "#/definitions/stringList" },
-                "constraints": { "$ref": "#/definitions/stringList" },
+                "objectives": { "$ref": "#/definitions/stringSet" },
+                "constraints": { "$ref": "#/definitions/stringSet" },
                 "label": { "type": "string" }
             },
             "additionalProperties": false
