@@ -62,3 +62,45 @@ experiments:
 ```
 
 Note: Omitting the principal parameters [Medium, Objective, Regulation] of a config file or the config file itself will lead to memote using the default model settings!
+
+The configuration file is validated against the following JSON schema:
+
+```json
+{
+    "$schema": "http://json-schema.org/draft-04/schema#",
+    "title": "memote experiments configuration schema",
+    "description": "The following JSON schema is used to validate a configuration file (typically YAML) that describes one or more experiments to be tested by memote.",
+
+    "definitions": {
+        "stringList": {
+            "type": "array",
+            "items": { "type": "string" },
+            "uniqueItems": true
+        },
+        "experiment": {
+            "type": "object",
+            "properties": {
+                "medium": { "type": "string" },
+                "objectives": { "$ref": "#/definitions/stringList" },
+                "constraints": { "$ref": "#/definitions/stringList" },
+                "label": { "type": "string" }
+            },
+            "additionalProperties": false
+        }
+    },
+
+    "type": "object",
+    "properties": {
+        "version": {
+            "type": "string",
+            "enum": ["0.1"]
+        },
+        "experiments": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/definitions/experiment" }
+        }
+    },
+    "required": ["version", "experiments"],
+    "additionalProperties": false
+}
+```
