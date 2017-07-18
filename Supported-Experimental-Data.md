@@ -28,20 +28,20 @@ Note: It is important to use the same gene IDs that are used by the model!
 As an optional input, memote supports the use of YAML formatted configuration files. Here a user can specify the details of the conditions used for a given experiment. In all types of experiments it is possible to change the objective and constraints by supplying either reaction IDs or Optlang constraint definitions in the form of .json files. With yield, secretion and essentiality experiments the medium has to be specified in the config.yml since changing the medium there constitutes a novel experiment. For growth studies and production experiments the media is defined within the tabular data files.
 
 ## Configuration Template:
-    version: "0.1"
-    experiments:
-        Experiment_Id: #alphanumeric ID only, the same as the .csv for the experiment.
-            Medium: "known_medium.csv"
-            Objective:
-                    -"single_reaction_id"
-                    # or
-                    -"Optlang_Obj_Function.json"
-                    # or
-                    - "list_of_multiple"
-                    - "reaction_ids"
-            Constraints:
-                    -"ratio_constraint_definion.json"
-            Label: "Plot-Ready Label" #can contain any symbol of regular text
+
+```yaml
+version: "0.1"
+experiments:
+  Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
+    medium: "known_medium.csv"
+    objective:
+      - "single_reaction_id"
+      # or
+      - "Optlang_Obj_Function.json"
+    constraints:
+      - "ratio_constraint_definion.json"
+    label: "Plot-Ready Label" #can contain any symbol of regular text
+```
 
 For instance, if the gene essentiality study was carried out in a special medium the model's constrains on uptake reactions have to be adapted. So, instead of using M9 minimal medium and glucose, a user has used a different carbon source: "M9_mannose.csv". Carbon sources are defined in a simple .csv file in the folder /data/experiments/media.
 
