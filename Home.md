@@ -24,8 +24,8 @@ Overview of the status of tests that memote covers.
    - [X] Test Transport Reaction Presence (transport reaction >= 1) [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
    - [X] Calculate the amount of purely metabolic reactions [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
    - [X] Calculate the amount of unique metabolites [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
-   - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
-   - [ ] Calculate degree of completeness (requires gbk as input)
+   - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)[#188](https://github.com/opencobra/memote/issues/188)
+   - [ ] Calculate degree of completeness (requires gbk as input)[#188](https://github.com/opencobra/memote/issues/188)
    - [ ] (Test for version increment (requires git history))?
 2. **Biomass**
    - [X] Test presence biomass reaction(s) [#23](https://github.com/biosustain/memote/pull/23)
