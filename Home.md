@@ -19,11 +19,11 @@ Overview of the status of tests that memote covers.
    - [X] Test presence metabolite charge [#106](https://github.com/biosustain/memote/issues/106), [#108](https://github.com/biosustain/memote/pull/108)
    - [X] Statistics on constraint distribution (How many reactions are unconstrained, irreversible, have an upper bound, etc.)[#67](https://github.com/biosustain/memote/issues/67), [#108](https://github.com/biosustain/memote/pull/108)
    - [X] Calculate the ratio between reactions and genes included in the reconstruction as a measure of metabolic coverage >1 [#107](https://github.com/biosustain/memote/issues/107), [#108](https://github.com/biosustain/memote/pull/108)
-   - [X] Test compartments presence (compartments > 3) [#144](https://github.com/opencobra/memote/issues/144) [#166](https://github.com/opencobra/memote/pull/166)
-   - [X] Test Enzyme Complex Presence (enzyme complexes >= 1) [#144](https://github.com/opencobra/memote/issues/144) [#166](https://github.com/opencobra/memote/pull/166)
-   - [X] Test Transport Reaction Presence (transport reaction >= 1) [#144](https://github.com/opencobra/memote/issues/144) [#166](https://github.com/opencobra/memote/pull/166)
-   - [X] Calculate the amount of purely metabolic reactions [#144](https://github.com/opencobra/memote/issues/144) [#166](https://github.com/opencobra/memote/pull/166)
-   - [X] Calculate the amount of unique metabolites [#144](https://github.com/opencobra/memote/issues/144) [#166](https://github.com/opencobra/memote/pull/166)
+   - [X] Test compartments presence (compartments > 3) [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
+   - [X] Test Enzyme Complex Presence (enzyme complexes >= 1) [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
+   - [X] Test Transport Reaction Presence (transport reaction >= 1) [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
+   - [X] Calculate the amount of purely metabolic reactions [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
+   - [X] Calculate the amount of unique metabolites [#144](https://github.com/opencobra/memote/issues/144), [#166](https://github.com/opencobra/memote/pull/166)
    - [ ] Calculate Species Knowledge Index (SKI) (requires gbk and species name as input)
    - [ ] Calculate degree of completeness (requires gbk as input)
    - [ ] (Test for version increment (requires git history))?
@@ -48,9 +48,9 @@ Overview of the status of tests that memote covers.
    - [ ] Test NADPH production in closed state of the model
    - [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57), [#35](https://github.com/biosustain/memote/issues/35)
    - [X] Test blocked reactions [#58](https://github.com/biosustain/memote/pull/58), [#83](https://github.com/biosustain/memote/pull/83), [#69](https://github.com/biosustain/memote/issues/69)
-   - [X] Test for the presence of orphaned metabolites [#143][#182]
-   - [X] Test for the presence of deadend metabolites [#143][#182]
-   - [X] Test for the presence of disconnected metabolites [#143][#182]
+   - [X] Test for the presence of orphaned metabolites [#143](https://github.com/biosustain/memote/issues/143), [#182](https://github.com/biosustain/memote/pull/182)
+   - [X] Test for the presence of deadend metabolites [#143](https://github.com/biosustain/memote/issues/143), [#182](https://github.com/biosustain/memote/pull/182)
+   - [X] Test for the presence of disconnected metabolites [#143](https://github.com/biosustain/memote/issues/143), [#182](https://github.com/biosustain/memote/pull/182)
    - [ ] Test thermodynamic consistency
    - [ ] Test for reasonable bounds [#3](https://github.com/biosustain/memote/issues/3)
    - [ ] (Test reaction direction/ reversibility based on estimated standard deltaG)? [#60](https://github.com/biosustain/memote/issues/60)
