@@ -44,8 +44,8 @@ Overview of the status of tests that memote covers.
    - [ ] Test logic of GPR - [#61](https://github.com/biosustain/memote/pull/61)
    - [X] Test stoichiometric consistency [#14](https://github.com/biosustain/memote/pull/14), [#55](https://github.com/biosustain/memote/pull/55)
    - [X] Test ATP production in closed state of the model [#57](https://github.com/biosustain/memote/pull/57)
-   - [ ] Test NADH production in closed state of the model
-   - [ ] Test NADPH production in closed state of the model
+   - [ ] Test NADH production in closed state of the model [#189](https://github.com/opencobra/memote/issues/189)
+   - [ ] Test NADPH production in closed state of the model [#189](https://github.com/opencobra/memote/issues/189)
    - [X] Test unbalanced reactions [#57](https://github.com/biosustain/memote/pull/57), [#35](https://github.com/biosustain/memote/issues/35)
    - [X] Test blocked reactions [#58](https://github.com/biosustain/memote/pull/58), [#83](https://github.com/biosustain/memote/pull/83), [#69](https://github.com/biosustain/memote/issues/69)
    - [X] Test for the presence of orphaned metabolites [#143](https://github.com/biosustain/memote/issues/143), [#182](https://github.com/biosustain/memote/pull/182)
