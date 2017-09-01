@@ -61,12 +61,12 @@ Overview of the status of tests that memote covers.
    - [ ] (Test correct directionality of transport reactions)? [#70](https://github.com/biosustain/memote/issues/70)
 4. **Annotation**
    - [ ] (Test presence of a human readable 'decision/ evidence' description field in annotation in the form of [ECO](http://www.evidenceontology.org/userguide/))?
-   - [ ] (Test presence reaction subsystem (SEED or KEGG))?
-   - [ ] (Test subsystem more than central carbon metabolism)?
+   - [ ] (Test presence reaction subsystem (SEED or KEGG))? [#187](https://github.com/biosustain/memote/issues/187)
+   - [ ] (Test subsystem more than central carbon metabolism)? [#187](https://github.com/biosustain/memote/issues/187)
    - [ ] Test presence of reaction confidence score [#59](https://github.com/biosustain/memote/issues/59)
    - [ ] Test style of reaction confidence score to be in accordance with specified SOP [#59](https://github.com/biosustain/memote/issues/59)
-   - [ ] (Test confidence score 3 and 4 reactions for presence of DOI (or better Pubmed ID) in annotation dict)?
-   - [ ] (Test number of included DOI (or better Pubmed ID) == number of reactions as a score for manual curation)?
+   - [ ] (Test confidence score 3 and 4 reactions for presence of DOI (or better Pubmed ID) in annotation dict)?[#186](https://github.com/biosustain/memote/issues/186)
+   - [ ] (Test number of included DOI (or better Pubmed ID) == number of reactions as a score for manual curation)?[#186](https://github.com/biosustain/memote/issues/186)
    - [X] Test consistency of metabolite IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103) [#62](https://github.com/biosustain/memote/pull/62)
    - [X] Test presence metabolite annotations [#103](https://github.com/biosustain/memote/pull/103)
    - [X] Test presence of specific type of metabolite annotations in MIRIAM style [#103](https://github.com/biosustain/memote/pull/103)
@@ -79,9 +79,9 @@ Overview of the status of tests that memote covers.
      - [X] MetaNetX [#33](https://github.com/biosustain/memote/issues/33)
      - [X] BiGG
      - [X] Biocyc
-     - [ ] Pubchem Compound ID
+     - [X] Pubchem Compound ID [#154](https://github.com/biosustain/memote/issues/154), [#181](https://github.com/biosustain/memote/pull/181)
      - [ ] SMILES
-     - [ ] InChI Full Lenght
+     - [ ] InChI Full Length
    - [X] Test validity of metabolite annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
    - [X] Test consistency of reaction IDs (belonging to a known database namespace) [#103](https://github.com/biosustain/memote/pull/103), [#62](https://github.com/biosustain/memote/pull/62)
    - [X] Test presence reaction annotations [#103](https://github.com/biosustain/memote/pull/103)
@@ -96,9 +96,9 @@ Overview of the status of tests that memote covers.
      - [ ] Pubchem
      - [ ] Chebi
    - [X] Test validity of reaction annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
-   - [ ] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism)
-   - [ ] Test presence gene annotations
-   - [ ] Test presence of specific type of gene annotations in MIRIAM style
+   - [ ] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism) [#185](https://github.com/opencobra/memote/issues/185)
+   - [ ] Test presence gene annotations [#185](https://github.com/opencobra/memote/issues/185)
+   - [ ] Test presence of specific type of gene annotations in MIRIAM style [#185](https://github.com/opencobra/memote/issues/185)
      - [ ] RefSeq gene ID
      - [ ] Genbank gene ID
      - [ ] Uniprot
@@ -115,7 +115,7 @@ Overview of the status of tests that memote covers.
       - [X] Test that non-abc transport reactions are tagged with 't' [#20](https://github.com/biosustain/memote/pull/20)
       - [X] Test that abc transport reactions are tagged with 'abc' [#20](https://github.com/biosustain/memote/pull/20)
       - [X] Test that metabolite IDs are all lower-case within exceptions
-      - [ ] Test that reaction IDs are all upper-case within exceptions
+      - [ ] Test that reaction IDs are all upper-case within exceptions [#184](https://github.com/biosustain/memote/pull/184)
       - [X] Test that demand reaction IDs are all prefixed with 'DM_' [#20](https://github.com/biosustain/memote/pull/20),  [#66](https://github.com/biosustain/memote/pull/66)
       - [X] Test that exchange reaction IDs are all prefixed with 'EX_' [#20](https://github.com/biosustain/memote/pull/20), [#66](https://github.com/biosustain/memote/pull/66)
       - [X] Test that sink reaction IDs are all prefixed with 'SK_' [#102](https://github.com/biosustain/memote/pull/102), [#66](https://github.com/biosustain/memote/pull/66)
