@@ -33,7 +33,7 @@ As an optional input, memote supports the use of YAML formatted configuration fi
 version: "0.1"
 experiments:
   Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
-    medium: "known_medium.csv"
+    medium: "known_medium"
     objectives:
       - "single_reaction_id"
       # or
@@ -53,7 +53,7 @@ Note: It is important that the experiment ID is identical to the data file (`.cs
 version: "1.1"
 experiments:
   strain_V28_essentiality_m9_mannose:
-    medium: "m9_mannose.csv"
+    medium: "m9_mannose"
     objectives:
       - "BIOMASS"
     regulation:
