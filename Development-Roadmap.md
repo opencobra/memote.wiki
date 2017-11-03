@@ -5,6 +5,13 @@ Please refer to: https://waffle.io/opencobra/memote.
 
 Issues we plan to cover sooner are at the top of the 'sorted' section, the further down they are the lesser the priority we've assigned to them.
 
+## Sprint Plan for November/ December:
+* Collect and display all results and meta-information from the tests
+* Define a universal set of scored core tests
+* Run a meta-study of model quality and reconstruction pipeline endpoints
+* Extend data tests
+
+
 ## Future Plans
 Extensions and ideas in no specific order, but quite likely to be tackled soon.
 * Display all results and meta-information on the reports
