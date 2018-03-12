@@ -31,9 +31,16 @@ As an optional input, memote supports the use of YAML formatted configuration fi
 
 ```yaml
 version: "0.1"
+media:
+  context: # by default data/experimental/media if set everything else will be searched relative to this directory
+  known_medium:
+    filename:  # by default <context>/known_medium.csv so outer context + identifier + CSV
 experiments:
+  type: "essentiality"
+  context: # by default data/experimental if set everything else will be searched relative to this directory
   Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
-    medium: "known_medium"
+    context:  # by default data/experimental/<type> files will be searched relative to this directory
+    medium: "known_medium" # medium key
     objectives:
       - "single_reaction_id"
       # or
