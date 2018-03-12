@@ -34,12 +34,12 @@ version: "0.1"
 medium:
   context: # by default data/experimental/media everything will be searched relative to this directory
   definitions:
-  - known_medium:
+    known_medium:
       filename:  # by default <context>/<known_medium>.csv so outer context + identifier + CSV
 essentiality:
   context: # by default data/experimental/essentiality everything will be searched relative to this directory  
   experiments:
-  - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
+    Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
       filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
       medium: "known_medium" # medium key
       objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
@@ -49,7 +49,7 @@ essentiality:
 growth:
   context:  # by default data/experimental/growth, everything will be searched relative to this directory
   experiments:
-  - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
+    Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
       filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
       medium: "known_medium" # medium key
       objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
