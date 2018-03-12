@@ -31,7 +31,7 @@ As an optional input, memote supports the use of YAML formatted configuration fi
 
 ```yaml
 version: "0.1"
-media:
+medium:
   context: # by default data/experimental/media everything will be searched relative to this directory
   known_medium:
     filename:  # by default <context>/<known_medium>.csv so outer context + identifier + CSV
