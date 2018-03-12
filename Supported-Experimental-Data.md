@@ -33,28 +33,29 @@ As an optional input, memote supports the use of YAML formatted configuration fi
 version: "0.1"
 medium:
   context: # by default data/experimental/media everything will be searched relative to this directory
-  known_medium:
-    filename:  # by default <context>/<known_medium>.csv so outer context + identifier + CSV
+  definitions:
+  - known_medium:
+      filename:  # by default <context>/<known_medium>.csv so outer context + identifier + CSV
 essentiality:
   context: # by default data/experimental/essentiality everything will be searched relative to this directory  
   experiments:
   - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
-    filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
-    medium: "known_medium" # medium key
-    objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
-    constraints:
+      filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
+      medium: "known_medium" # medium key
+      objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
+      constraints:
       - "ratio_constraint_definion.json"
-    label: "Plot-Ready Label"
+      label: "Plot-Ready Label"
 growth:
   context:  # by default data/experimental/growth, everything will be searched relative to this directory
   experiments:
   - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
-    filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
-    medium: "known_medium" # medium key
-    objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
-    constraints:
+      filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
+      medium: "known_medium" # medium key
+      objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
+      constraints:
       - "ratio_constraint_definion.json"
-    label: "Plot-Ready Label"
+      label: "Plot-Ready Label"
 ```
 
 For instance, if the gene essentiality study was carried out in a special medium the model's constrains on uptake reactions have to be adapted. So, instead of using M9 minimal medium and glucose, a user has used a different carbon source: `"M9_mannose.csv"`. Carbon sources are defined in a simple `.csv` file in the folder `data/experiments/media/`.
