@@ -37,7 +37,8 @@ medium:
     filename:  # by default <context>/<known_medium>.csv so outer context + identifier + CSV
 essentiality:
   context: # by default data/experimental/essentiality everything will be searched relative to this directory  
-  Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
+  experiments:
+  - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
     filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
     medium: "known_medium" # medium key
     objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
@@ -46,7 +47,8 @@ essentiality:
     label: "Plot-Ready Label"
 growth:
   context:  # by default data/experimental/growth, everything will be searched relative to this directory
-  Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
+  experiments:
+  - Experiment_Id: #alphanumeric name only, the same as the filename for the experiment.
     filename:  # by default <context>/<Experiment_Id>.csv so outer context + identifier + CSV
     medium: "known_medium" # medium key
     objective: "single_reaction_id"  # or "Optlang_Obj_Function.json"
