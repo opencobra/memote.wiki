@@ -1,10 +1,8 @@
 # memote - A continuously integrated metabolic model testing suite
 
-**DISCLAIMER: This page is currently under construction.**
+**DISCLAIMER: This page is subject to changes as the tool development progresses.**
 
-We're hard at work to make memote the most comprehensive functional testing pipeline for genome-scale metabolic models.
-
-## Test Catalogue
+## Test Catalogue (Compiled 2018-06-19)
 
 Overview of the status of tests that memote covers.
 
