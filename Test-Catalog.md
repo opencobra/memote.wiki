@@ -8,7 +8,7 @@ A meaningful score can only be calculated on tests that are universal to constra
    - Number of Mass-Unbalanced Reactions
    - Number of Disconnected Metabolites
    - Stoichiometric Consistency
-   - Number of Charge-Imbalanced Reactions(https://github.com/biosustain/memote/pull/108)
+   - Number of Charge-Imbalanced Reactions
    - Fraction of Unbounded Reactions in the Default Condition
    - Number of Metabolites Produced Without Substrate Consumption
    - Number of Metabolites Consumed Without Product Removal
