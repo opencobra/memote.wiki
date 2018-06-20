@@ -30,7 +30,7 @@ A meaningful score can only be calculated on tests that are universal to constra
    - Genes without SBO-Term Annotation
    - Metabolic Reactions without SBO:0000176
    - Transport Reactions without SBO:0000185
-   - Metabolites without SBO:0000247(https://github.com/biosustain/memote/issues/35)
+   - Metabolites without SBO:0000247
    - Genes without SBO:0000243
    - Exchange reactions without SBO:0000627
    - Demand reactions without SBO:0000628
