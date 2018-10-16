@@ -95,18 +95,23 @@ Overview of the status of tests that memote covers.
      - [ ] Chebi
    - [X] Test validity of reaction annotation identifiers [#103](https://github.com/biosustain/memote/pull/103)
    - [ ] Test consistency of gene IDs (belonging to refseq/ genbank namespace of target organism) [#185](https://github.com/opencobra/memote/issues/185)
-   - [ ] Test presence gene annotations [#185](https://github.com/opencobra/memote/issues/185)
-   - [ ] Test presence of specific type of gene annotations in MIRIAM style [#185](https://github.com/opencobra/memote/issues/185)
-     - [ ] RefSeq gene ID
+   - [X] Test presence gene annotations [#185](https://github.com/opencobra/memote/issues/185)
+   - [X] Test presence of specific type of gene annotations in MIRIAM style [#185](https://github.com/opencobra/memote/issues/185)
+     - [X] RefSeq gene ID
      - [ ] Genbank gene ID
-     - [ ] Uniprot
+     - [X] Uniprot
      - [ ] Swissprot
      - [ ] EC-Code
      - [ ] BRENDA
      - [ ] E.Coli Gene Names
-     - [ ] KEGG
-   - [ ] Test validity of gene annotation identifiers
-5. **Syntax**
+     - [X] KEGG
+     - [X] NCBI GI
+     - [X] NCBI Protein
+     - [X] CCDS
+     - [X] HPRD
+     - [X] ASAP
+   - [X] Test validity of gene annotation identifiers
+5. **Syntax - THIS CATEGORY HAS BEEN REMOVED**
    1. BiGG specific:
       - [X] Test if non-transport reactions tagged to be in a compartment act on metabolites from that compartment [#10](https://github.com/biosustain/memote/pull/10)
       - [X] Test if non-transport reactions outside the cytosol are tagged accordingly [#10](https://github.com/biosustain/memote/pull/10)
@@ -123,14 +128,14 @@ Overview of the status of tests that memote covers.
    - [ ] Test if input data is present [#39](https://github.com/biosustain/memote/issues/39)
    - [ ] Test that input data is in the specified format [#39](https://github.com/biosustain/memote/issues/39)
 2. genome
-   - [ ] Test if gene essentiality data is available [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
-   - [ ] Test if predictions equal gene essentiality results [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
+   - [X] Test if gene essentiality data is available [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
+   - [X] Test if predictions equal gene essentiality results [#39](https://github.com/biosustain/memote/issues/39), [#77](https://github.com/biosustain/memote/issues/77)
 3. media
    - [ ] Test model for known carbon splits [#75](https://github.com/biosustain/memote/issues/75)
    - [ ] Test model for P/O-ratios [#75](https://github.com/biosustain/memote/issues/75)
-   - [ ] Test predicted in silico behaviour against experimental measurements on different growth media [#68](https://github.com/biosustain/memote/issues/68), [#71](https://github.com/biosustain/memote/issues/71)
+   - [X] Test predicted in silico behaviour against experimental measurements on different growth media [#68](https://github.com/biosustain/memote/issues/68), [#71](https://github.com/biosustain/memote/issues/71)
 4. secprod
    - [ ] Test if compounds known to accumulate overlap with demand reactions [#65](https://github.com/biosustain/memote/pull/65)
    - [ ] Test for known secretion products [#72](https://github.com/biosustain/memote/issues/72)
 5. auxotrophies
-   - [ ] Test that the model does not grow/ produce a certain compound in a certain condition [#74](https://github.com/biosustain/memote/issues/74)
+   - [X] Test that the model does not grow/ produce a certain compound in a certain condition [#74](https://github.com/biosustain/memote/issues/74)
